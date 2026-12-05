@@ -1,7 +1,0 @@
-* Game Dev:
-
-  * Roblox
- 
-  * MonoGame
-
-
