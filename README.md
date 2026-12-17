@@ -6,6 +6,8 @@
 
   * Roblox
 
+  * Löve2D
+
   * Roblox Data Stores
 
   * Roblox Networking & Security
