@@ -6,10 +6,6 @@
 
   * Roblox
 
-  * Löve2D
-
-  * Defold Engine? (I'm not sure...)
-
   * Roblox Data Stores
 
   * Roblox Networking & Security
@@ -19,3 +15,7 @@
   * Roblox Monetization
 
   * Roblox Game Loop & Retention
+
+# Game Dev Step 2:
+
+  * I hope I'll use Defold Engine, but not yet... Later!
