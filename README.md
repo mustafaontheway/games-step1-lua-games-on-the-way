@@ -1,4 +1,4 @@
-# Game Dev Step 1:
+# Game Dev Step 1.1:
 
   * My Roblox Games
 
@@ -16,6 +16,6 @@
 
   * Roblox Game Loop & Retention
 
-# Game Dev Step 2:
+# Game Dev Step 1.2:
 
   * I hope I'll use Defold Engine, but not yet... Later!
