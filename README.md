@@ -16,8 +16,8 @@
 
   * Roblox Game Loop & Retention
 
-  * Love2D
-
 # Game Dev Step 1.2:
+
+  * Love2D
 
   * I hope I'll use Defold Engine, but not yet... Later!
