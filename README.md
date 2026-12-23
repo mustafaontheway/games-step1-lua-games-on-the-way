@@ -20,4 +20,4 @@
 
   * Love2D
 
-  * I hope I'll use Defold Engine, but not yet... Later!
+  * I hope I'll use Defold Engine, but I'm not sure... I'll decide later. Defold, Godot or GameMaker...
