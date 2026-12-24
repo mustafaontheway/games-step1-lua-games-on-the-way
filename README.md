@@ -18,4 +18,10 @@
 
 # Game Dev Step 1.2:
 
-  * Godot Engine
+  * Godot Engine 2D
+
+  * Godot UI
+
+# Game Dev Step 1.3:
+
+  * Godot Engine 3D
