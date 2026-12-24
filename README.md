@@ -16,6 +16,8 @@
 
   * Roblox Game Loop & Retention
 
+  * Roblox Services
+
 # Game Dev Step 1.2:
 
   * Godot Engine 2D
