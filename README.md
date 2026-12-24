@@ -18,6 +18,4 @@
 
 # Game Dev Step 1.2:
 
-  * Love2D
-
-  * An engine, but which? Defold, GameMaker or Godot... I'll decide later!
+  * Godot Engine
