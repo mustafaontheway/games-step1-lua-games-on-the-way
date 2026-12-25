@@ -1,4 +1,4 @@
-# Game Dev Step 1.1:
+# Game Dev Step 1.1 (2027):
 
   * My Roblox Games
 
@@ -20,10 +20,10 @@
 
 # Game Dev Step 1.2:
 
-  * Godot Engine 2D
+  * Godot Engine 2D (Not Yet)
 
-  * Godot UI
+  * Godot UI (2027)
 
 # Game Dev Step 1.3:
 
-  * Godot Engine 3D
+  * Godot Engine 3D (Not Yet)
