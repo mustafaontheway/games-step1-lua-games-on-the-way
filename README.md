@@ -1,22 +1,8 @@
-# Game Dev Step 1.1 (2027):
+# Game Dev Step 1.1:
 
-  * My Roblox Games
+  * My Roblox Games (2027)
 
-  * Lua & Luau
-
-  * Roblox
-
-  * Roblox Data Stores
-
-  * Roblox Networking & Security
-
-  * Roblox UI & UX
-
-  * Roblox Monetization
-
-  * Roblox Game Loop & Retention
-
-  * Roblox Services
+  * Lua & Luau (2027)
 
 # Game Dev Step 1.2:
 
